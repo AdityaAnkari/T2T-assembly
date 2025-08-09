@@ -1,0 +1,12 @@
+chr - chr1  1_ptg000018l   0 44138311  chr1_color
+chr - chr2  2_ptg000011l   0 37725707  chr2_color
+chr - chr3  3_ptg000007l   0 38287937  chr3_color
+chr - chr4  4_ptg000016l   0 34584526  chr4_color
+chr - chr5  5_ptg000002l   0 30759977  chr5_color
+chr - chr6  6_ptg000012l   0 32224570  chr6_color
+chr - chr7  7_ptg000004l   0 30669131  chr7_color
+chr - chr8  8_ptg000003l   0 31002909  chr8_color
+chr - chr9  9_ptg000013l   0 23786802  chr9_color
+chr - chr10 10_ptg000001l  0 24671621  chr10_color
+chr - chr11 11_ptg000008l  0 31034487  chr11_color
+chr - chr12 12_ptg000019l  0 28282528  chr12_color
